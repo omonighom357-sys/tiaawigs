@@ -1,0 +1,8 @@
+{
+  "name": "Tiaa Wigs",
+  "description": "Luxury human hair wigs crafted for the confident woman. Hand-selected HD lace units, routine accessories, and bespoke concierge delivery from Lagos nationwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
