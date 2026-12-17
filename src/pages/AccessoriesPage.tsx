@@ -44,7 +44,7 @@ export const AccessoriesPage: React.FC = () => {
             return (
               <ScrollReveal key={acc.id} delayMs={idx * 65}>
                 <article className="flex h-full flex-col overflow-hidden rounded-xl border border-[#1D181A]/8 bg-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-16px_rgba(29,24,26,0.14)]">
-                  <div className="relative aspect-[4/3] overflow-hidden bg-[#F6F1EE]">
+                  <div className="relative aspect-square overflow-hidden bg-[#F6F1EE]">
                     <img
                       src={acc.image}
                       alt={acc.name}

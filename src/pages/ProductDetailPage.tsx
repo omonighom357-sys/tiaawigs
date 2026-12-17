@@ -95,12 +95,12 @@ export const ProductDetailPage: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 items-start">
           {/* Left Sticky Portrait Gallery */}
           <div className="lg:sticky lg:top-24 lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#1D181A]/10 bg-[#F6F1EE]">
+            <div className="mx-auto max-w-[480px] overflow-hidden rounded-2xl border border-[#1D181A]/10 bg-[#F6F1EE]">
               <img
                 src={wig.image}
                 alt={wig.name}
                 referrerPolicy="no-referrer"
-                className="aspect-[5/4] w-full object-cover object-top"
+                className="aspect-square w-full object-cover object-top"
               />
             </div>
 

@@ -48,7 +48,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ wig }) => {
             handleOpenDetail();
           }
         }}
-        className="relative aspect-[5/4] w-full overflow-hidden bg-[#F6F1EE] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B83A64]"
+        className="relative aspect-square w-full overflow-hidden bg-[#F6F1EE] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B83A64]"
         aria-label={`View details for ${wig.name}`}
       >
         {!imgError ? (

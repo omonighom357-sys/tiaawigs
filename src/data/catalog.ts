@@ -409,7 +409,7 @@ export const SCROLL_RUNWAY_CHAPTERS = [
     subtitle: '28 inch · 200% Density · HD Lace',
     price: 85000,
     productSlug: 'bone-straight',
-    image: '/images/editorial/hero-portrait.jpg',
+    image: '/images/editorial/runway-bone-straight.jpg',
     narrative:
       'Double-drawn from a single donor so every strand stays uniformly full from crown to tip. Pressed to a liquid sheen that catches ambient light without ever looking greasy.',
     detailSpec: 'Cuticle-aligned virgin strands · Glueless adjustable strap',

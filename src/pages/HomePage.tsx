@@ -39,29 +39,41 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="animate-page-enter">
-      {/* 1. EDITORIAL HERO WITH UPLOADED CAMPAIGN PHOTOGRAPH BACKGROUND */}
-      <section className="relative overflow-hidden bg-[#F3E6E5] border-b border-[#1D181A]/8">
+      {/* 1. EDITORIAL HERO WITH PERMANENT UPLOADED CAMPAIGN PHOTOGRAPH BACKGROUND */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#F4EAE8] via-[#F5E7E6] to-[#F3D5D3] border-b border-[#1D181A]/8">
         {/* Full-Width Editorial Background Photograph */}
         <div className="pointer-events-none absolute inset-0">
+          {/* Mobile Full-Bleed Portrait Framing */}
           <img
-            src="/assets/aistudio/IMG-20261216-WA6706_06b730dd.jpg"
+            src="/images/editorial/hero-campaign.jpg"
             alt="Tiaa Wigs Luxury Campaign Portrait"
             referrerPolicy="no-referrer"
-            className="h-full w-full object-cover object-[center_22%] sm:object-[68%_24%] lg:object-[72%_25%] opacity-85"
+            className="h-full w-full object-cover object-[center_26%] opacity-85 md:hidden"
           />
-          {/* Measured Translucent Warm-Ivory Veil for Effortless Legibility */}
+
+          {/* Desktop Seamless Studio Campaign Framing (Full Crown-to-Waves Visibility) */}
+          <div className="hidden md:block absolute inset-y-0 right-0 w-[56%] lg:w-[48%] xl:w-[44%]">
+            <img
+              src="/images/editorial/hero-campaign.jpg"
+              alt="Tiaa Wigs Luxury Campaign Portrait"
+              referrerPolicy="no-referrer"
+              className="h-full w-full object-cover object-[center_28%] opacity-[0.86] [mask-image:linear-gradient(to_right,transparent_0%,black_24%,black_100%)]"
+            />
+          </div>
+
+          {/* Balanced Warm-Ivory Translucent Veil for Subtle Luxury Softening & Text Contrast */}
           <div
             className="absolute inset-0 md:hidden"
             style={{
               background:
-                'linear-gradient(180deg, rgba(250,248,246,0.72) 0%, rgba(250,248,246,0.58) 48%, rgba(250,248,246,0.92) 100%)',
+                'linear-gradient(180deg, rgba(250,248,246,0.72) 0%, rgba(250,248,246,0.56) 48%, rgba(250,248,246,0.88) 100%)',
             }}
           />
           <div
             className="hidden md:block absolute inset-0"
             style={{
               background:
-                'linear-gradient(90deg, rgba(250,248,246,0.94) 0%, rgba(250,248,246,0.82) 38%, rgba(250,248,246,0.38) 65%, rgba(250,248,246,0.12) 100%)',
+                'linear-gradient(90deg, rgba(250,248,246,0.90) 0%, rgba(250,248,246,0.74) 40%, rgba(250,248,246,0.28) 68%, rgba(250,248,246,0.14) 100%)',
             }}
           />
         </div>

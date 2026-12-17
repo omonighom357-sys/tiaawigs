@@ -46,10 +46,10 @@ export const EntranceCurtain: React.FC<EntranceCurtainProps> = ({ visible, onCom
       {/* Editorial Campaign Background Photograph with Gentle Fade-In */}
       <div className="absolute inset-0 animate-fade-in">
         <img
-          src="/assets/aistudio/IMG-20261216-WA6706_06b730dd.jpg"
+          src="/images/editorial/hero-campaign.jpg"
           alt="Tiaa Wigs Editorial Portrait"
           referrerPolicy="no-referrer"
-          className="h-full w-full object-cover object-[center_20%] opacity-45 scale-[1.02]"
+          className="h-full w-full object-cover object-[center_26%] opacity-45 scale-[1.02]"
         />
         <div
           className="absolute inset-0"
